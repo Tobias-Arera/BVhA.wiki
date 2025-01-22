@@ -27,4 +27,4 @@ Tournusmäßig erfolgt die Veröffentlichung neuer Arbeitsstände sowie die Arch
 ***
 
 ### How to contribute
-Auch unsere terminologische Expertise ist auf bestimmte Arbeitsfelder begrenzt. Eine umfassende fachspezifische Begriffsontologie zum Themenfeld historische Architektur kann nur gemeinsam entstehen. Dazu brauchen wir Euch alle. Gerne nehmen wir das umfassende Spezialwissen der gesamten Community auf. 
+Unsere terminologische Expertise ist auf bestimmte Arbeitsfelder begrenzt. Eine umfassende fachspezifische Begriffsontologie zum Themenfeld historische Architektur kann nur gemeinsam entstehen. Dazu brauchen wir Euch alle. Gerne nehmen wir das umfassende Spezialwissen der gesamten Community auf. Vorschläge für Weiterentwicklungen und Korrekturen können unter ["Issues"](https://github.com/Tobias-Arera/BVhA/issues) an uns gesendet werden.
